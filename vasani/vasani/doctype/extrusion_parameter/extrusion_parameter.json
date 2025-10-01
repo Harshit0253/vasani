@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "EP-.#####",
+ "creation": "2025-09-08 14:35:47.473915",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "timestamp",
+  "zone_1_temp_c",
+  "zone_2_temp_c",
+  "die_temp_c",
+  "line_speed_mpm",
+  "presssure_bar",
+  "surface_finish_note"
+ ],
+ "fields": [
+  {
+   "fieldname": "timestamp",
+   "fieldtype": "Datetime",
+   "label": "Timestamp"
+  },
+  {
+   "fieldname": "zone_1_temp_c",
+   "fieldtype": "Float",
+   "label": "Zone 1 temp c"
+  },
+  {
+   "fieldname": "zone_2_temp_c",
+   "fieldtype": "Float",
+   "label": "Zone 2 temp c"
+  },
+  {
+   "fieldname": "die_temp_c",
+   "fieldtype": "Float",
+   "label": "Die temp c"
+  },
+  {
+   "fieldname": "line_speed_mpm",
+   "fieldtype": "Float",
+   "label": "Line speed mpm"
+  },
+  {
+   "fieldname": "presssure_bar",
+   "fieldtype": "Float",
+   "label": "Presssure bar"
+  },
+  {
+   "fieldname": "surface_finish_note",
+   "fieldtype": "Small Text",
+   "label": "Surface finish note"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-27 18:10:03.298689",
+ "modified_by": "Administrator",
+ "module": "Vasani",
+ "name": "Extrusion Parameter",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

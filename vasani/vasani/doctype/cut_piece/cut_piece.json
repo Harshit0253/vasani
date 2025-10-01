@@ -1,0 +1,77 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "CP.-#####",
+ "creation": "2025-09-08 15:05:39.686751",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "piece_no",
+  "required_length_mm",
+  "actual_length_mm",
+  "weight_kg",
+  "wall_thickness_mm",
+  "qc_status",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "piece_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "piece no",
+   "reqd": 1
+  },
+  {
+   "fieldname": "required_length_mm",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Required length mm ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "actual_length_mm",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Actual length mm ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "weight_kg",
+   "fieldtype": "Float",
+   "label": "Weight kg"
+  },
+  {
+   "fieldname": "wall_thickness_mm",
+   "fieldtype": "Float",
+   "label": "Wall thickness mm"
+  },
+  {
+   "fieldname": "qc_status",
+   "fieldtype": "Select",
+   "label": "Qc Status",
+   "options": "\nPass\nFail"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-27 18:07:59.497566",
+ "modified_by": "Administrator",
+ "module": "Vasani",
+ "name": "Cut Piece",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

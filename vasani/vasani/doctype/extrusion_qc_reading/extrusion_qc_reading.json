@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "EQC-.#####",
+ "creation": "2025-09-08 14:44:21.659714",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_3oie",
+  "timestamp",
+  "diameter_mm",
+  "thickness_mm",
+  "surface_grade",
+  "result",
+  "checked_by",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_3oie",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "timestamp",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Timestamp",
+   "reqd": 1
+  },
+  {
+   "fieldname": "diameter_mm",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Diameter mm",
+   "reqd": 1
+  },
+  {
+   "fieldname": "thickness_mm",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Thickness mm",
+   "reqd": 1
+  },
+  {
+   "fieldname": "surface_grade",
+   "fieldtype": "Select",
+   "label": "Surface grade",
+   "options": "\nA\nB\nC"
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Result",
+   "options": "\nPass\nFail",
+   "reqd": 1
+  },
+  {
+   "fieldname": "checked_by",
+   "fieldtype": "Link",
+   "label": "Checked by ",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Extrusion QC Reading",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-01 11:02:34.108142",
+ "modified_by": "Administrator",
+ "module": "Vasani",
+ "name": "Extrusion QC Reading",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

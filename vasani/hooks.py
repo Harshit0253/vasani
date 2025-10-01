@@ -5,6 +5,67 @@ app_description = "vasani pips"
 app_email = "abhishekbhavsar2692@gmail.com"
 app_license = "mit"
 
+
+
+# hooks.py
+
+# Add Mixture Batch Link field in BOM
+# Patches
+# after_migrate = ["vasani.vasani.doctype.custom.add_mixture_batch_in_bom.add_mixture_batch_field"]
+# after_migrate = [
+#     "vasani.vasani.doctype.custom.add_mixture_batch_in_workorder.add_mixture_batch_field_in_workorder"
+# ]
+# after_migrate = [
+#     "vasani.vasani.doctype.custom.add_mixture_batch_in_productionplan.add_mixture_batch_field_in_productionplan"
+# ]
+
+# after_migrate = [
+#     "vasani.vasani.doctype.custom.add_Cutting_Log_in_oprationworkstation.add_cutting_log_field"
+# ]
+
+# after_migrate = [
+#     "vasani.vasani.doctype.custom.add_socketing_threading_log_in_operation.add_socketing_threading_log_field"
+# ]
+# after_migrate = [
+#     "vasani.vasani.doctype.custom.add_socketing_threading_log_in_workstation.add_socketing_threading_log_field"
+# ]
+
+
+
+# hooks.py
+
+after_migrate = [
+    "vasani.custom.add_Cutting_Log_in_oprationworkstation.add_cutting_log_field"
+]
+after_migrate = [
+    "vasani.custom.add_mixture_batch_in_workorder.add_mixture_batch_field_in_workorder"
+]
+after_migrate = [
+    "vasani.custom.add_mixture_batch_in_productionplan.add_mixture_batch_field_in_productionplan"
+]
+after_migrate = [
+    "vasani.custom.add_Cutting_Log_in_oprationworkstation.add_cutting_log_field"
+]
+after_migrate = [
+    "vasani.custom.add_socketing_threading_log_in_operation.add_socketing_threading_log_field"
+]
+after_migrate = [
+    "vasani.custom.add_socketing_threading_log_in_workstation.add_socketing_threading_log_field"
+]
+# run only after install/migrate
+after_migrate = [
+    "vasani.custom.add_Extrusion_Log_in_workstation.add_extrusion_log_field"
+]
+
+# doc_events = {
+# 	"Work Order": {
+# 		"on_update_after_submit": "vasani.custom.add_compound_storage_in_workorder.update_consumed_qty_for_required_items"
+# 	}
+# }
+
+
+
+
 # Apps
 # ------------------
 
